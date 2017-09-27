@@ -40,7 +40,7 @@ Milin, Petar, Dagmar Divjak, Strahinja Dimitrijević, and R. Harald Baayen. "Tow
 * Laura Suttle & Adele E. Golgberg. The partial productivity of constructions as induction [Suttle&Goldberg 2011|PDF](https://cloud.mail.ru/public/ABM8/beCACVh7d)  
 * D Divjak, N Szymor, A Socha-Michalik (2015) Less is more: possibility and necessity as centres of gravity in a usage-based classification of core modals in Polish. Russian Linguistics, 2015. [PDF](file:Divjaketal_RL2015.pdf)  
 * Eckhoff, Hanne M., Laura A. Janda, Tore Nesset. Old Church Slavonic BYTI. SEEJ, Vol. 58 (3), 2014, pp. 498-525. [Part 2. Constructional profiles](http://munin.uit.no/bitstream/handle/10037/7298/article.pdf?sequence=1&isAllowed=y)  
-* Martin Hilpert. Change in modal meanings: Another look at the shifting collocates of may [[file:Change_in_modal_meanings_Another_look_at.pdf]]  
+* Martin Hilpert. Change in modal meanings: Another look at the shifting collocates of may [PDF](https://cloud.mail.ru/public/GFks/1ydJgPhu5)  
 + Bert Cappelle and Ilse Depraetere. Response to Hilpert  
 * Bert Cappelle. To appear. What's pragmatics doing outside constructions? In: Ilse Depraetere and Raphael Salkie (eds.), Semantics and Pragmatics: Drawing a Line. Berlin / Heidelberg / New York: Springer [PDF](https://www.academia.edu/18471272/Whats_pragmatics_doing_outside_constructions)  
   
@@ -58,9 +58,9 @@ Light verb constructions in defferent languages
   
 ## Литература по курсу  
 * Divjak, Dagmar, Nina Szymor, Anna Socha-Michalik (2015) Less is more: possibility and necessity as centres of gravity in a usage-based classification of core modals in Polish. Russian Linguistics, 2015. [Divjak et al. 2015]()  
-* Endresen, Anna; Janda, Laura Alexis (2015) Five statistical models for Likert-type experimental data on acceptability judgments [[file:Likert scales & statistics article.pdf]]  
+* Endresen, Anna; Janda, Laura Alexis (2015) Five statistical models for Likert-type experimental data on acceptability judgments [PDF](https://cloud.mail.ru/public/7KYw/mJWRZUgaB)  
 * Eckhoff, Hanne M., Laura A. Janda, Tore Nesset. Old Church Slavonic BYTI [Part 1. grammatical profiles](http://munin.uit.no/bitstream/handle/10037/7297/article.pdf?sequence=1) [Part 2. Constructional profiles](http://munin.uit.no/bitstream/handle/10037/7298/article.pdf?sequence=1&isAllowed=y)  
-* Eckhoff, Hanne M., Laura A. Janda, Olga Lyashevskaya. Sorting Russian Aspect by Frequency Across Genres. [[file:Sorting Russian Aspect by Frequency Across GenresV4.pdf]]  
+* Eckhoff, Hanne M., Laura A. Janda, Olga Lyashevskaya. Sorting Russian Aspect by Frequency Across Genres. [PDF](https://cloud.mail.ru/public/MojY/dvqnXtebq)  
 * Tomasello 2003  
 * Croft & Cruse 2004  
 * Fried & Östman 2004  
